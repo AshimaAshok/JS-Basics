@@ -1,6 +1,6 @@
 var name="ASHIMA_ASHOK"
-console.log(name)
 var age="21"
+console.log(nam)
 console.log(age)
 var a=6
 var b=5
